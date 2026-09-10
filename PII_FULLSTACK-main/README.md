@@ -2,17 +2,18 @@
 
 ![PII Fullstack Banner](.github/assets/banner.svg)
 
-[![GitHub Stars](https://img.shields.io/github/stars/Da-ya7/PII_FULLSTACK?style=for-the-badge&logo=github)](https://github.com/Da-ya7/PII_FULLSTACK/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/Da-ya7/PII_FULLSTACK?style=for-the-badge&logo=github)](https://github.com/Da-ya7/PII_FULLSTACK/network/members)
-[![GitHub Issues](https://img.shields.io/github/issues/Da-ya7/PII_FULLSTACK?style=for-the-badge&logo=github)](https://github.com/Da-ya7/PII_FULLSTACK/issues)
-[![Last Commit](https://img.shields.io/github/last-commit/Da-ya7/PII_FULLSTACK?style=for-the-badge&logo=git)](https://github.com/Da-ya7/PII_FULLSTACK/commits/main)
+[![GitHub Stars](https://img.shields.io/github/stars/noormohamedk/PII-Mobile_App?style=for-the-badge\&logo=github)](https://github.com/noormohamedk/PII-Mobile_App/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/noormohamedk/PII-Mobile_App?style=for-the-badge\&logo=github)](https://github.com/noormohamedk/PII-Mobile_App/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/noormohamedk/PII-Mobile_App?style=for-the-badge\&logo=github)](https://github.com/noormohamedk/PII-Mobile_App/issues)
+[![Last Commit](https://img.shields.io/github/last-commit/noormohamedk/PII-Mobile_App?style=for-the-badge\&logo=git)](https://github.com/noormohamedk/PII-Mobile_App/commits/main)
 
-[![GitHub Repo](https://img.shields.io/badge/repo-PII__FULLSTACK-181717?logo=github)](https://github.com/Da-ya7/PII_FULLSTACK)
+[![GitHub Repo](https://img.shields.io/badge/repo-PII__Mobile__App-181717?logo=github)](https://github.com/noormohamedk/PII-Mobile_App)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](LICENSE)
-[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python&logoColor=white)](https://www.python.org/)
-[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter&logoColor=white)](https://flutter.dev/)
-[![Flask](https://img.shields.io/badge/Flask-Backend-000000?logo=flask&logoColor=white)](https://flask.palletsprojects.com/)
-[![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
+[![Python](https://img.shields.io/badge/Python-3.10%2B-3776AB?logo=python\&logoColor=white)](https://www.python.org/)
+[![Flutter](https://img.shields.io/badge/Flutter-3.x-02569B?logo=flutter\&logoColor=white)](https://flutter.dev/)
+[![Flask](https://img.shields.io/badge/Flask-Backend-000000?logo=flask\&logoColor=white)](https://flask.palletsprojects.com/)
+[![MySQL](https://img.shields.io/badge/MySQL-8.x-4479A1?logo=mysql\&logoColor=white)](https://www.mysql.com/)
+
 
 Production-style fullstack system for detecting and redacting Personally Identifiable Information from document images using a hybrid AI pipeline.
 
@@ -63,7 +64,7 @@ Flask Backend (app.py)
 ### 1. Clone
 
 ```bash
-git clone https://github.com/Da-ya7/PII_FULLSTACK.git
+git clone https://github.com/noormohamedk/PII-Mobile_App.git
 cd PII_FULLSTACK/PII
 ```
 
